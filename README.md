@@ -1,4 +1,4 @@
-# simple browser
+# soopenwaves
 WasabiOS上で、簡易版ブラウザを作成。<br/>
 書籍『［作って学ぶ］ブラウザのしくみ──HTTP、HTML、CSS、JavaScriptの裏側』より。
 
